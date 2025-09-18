@@ -26,9 +26,12 @@ use Illuminate\Support\Facades\Route;
 //    return view('home');
 //});
 
+// Submit Profile form page
+Route::get('/submit', function () {
+    return view('submitform');
+});
 
-
+// Fallback route (keep last)
 Route::get('/{any}', function () {
     return view('welcome');
 })->where('any', '.*');
-

@@ -14,3 +14,7 @@ const mix = require('laravel-mix');
 mix.js('resources/js/app.js', 'public/js')
     .react()
     .sass('resources/sass/app.scss', 'public/css');
+
+// Build the standalone SubmitForm React entry used by submitform.blade.php
+mix.js('resources/js/submitform.js', 'public/js')
+    .react();
